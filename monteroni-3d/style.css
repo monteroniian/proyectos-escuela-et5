@@ -671,3 +671,36 @@ h1,h2,h3,h4 { font-family: 'Fredoka', cursive; letter-spacing: .3px; }
   .step-arrow { transform: rotate(90deg); }
   .hospital-stats { gap: 16px; }
 }
+
+
+/* Real 3D-printed product photos */
+.hpc-photo-wrap {
+  width: 170px;
+  height: 170px;
+  margin: 6px auto 14px;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.14);
+}
+.hpc-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.pc-img {
+  padding: 0 !important;
+  overflow: hidden;
+  position: relative;
+  height: 220px;
+}
+.pc-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+.product-card:hover .pc-photo {
+  transform: scale(1.06);
+}
